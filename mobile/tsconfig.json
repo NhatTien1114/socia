@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/lib/api": ["./src/services/api"],
+      "@/*": ["../frontend/src/*"]
+    }
+  }
+}
